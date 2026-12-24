@@ -12,7 +12,7 @@ page: ""
 url: ""
 
 # カテゴリ・タグ
-categories: []
+categories: ["旅行"]
 tags: []
 ---
 ###
