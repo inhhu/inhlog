@@ -45,6 +45,10 @@ theme = "explore"
     # 書き換え：この階層に含めることで確実に認識させます
     mainSections = ["posts"] 
 
+  [params.analytics]
+    provider = "goatcounter"
+    id = "inhhh"  
+
 # --- メニュー設定 ---
 [menu]
   [[menu.main]]
